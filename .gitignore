@@ -31,6 +31,9 @@ emoji_error.log
 # Personal planning
 plan.md
 
+# Kilo AI agent instructions
+AGENTS.md
+
 # OS files
 .DS_Store
 Thumbs.db
