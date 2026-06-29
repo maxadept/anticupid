@@ -1,0 +1,27 @@
+[
+  {
+    "cellType": 1,
+    "name": "Normal Road",
+    "description": "People hope to find a partner here."
+  },
+  {
+    "cellType": 2,
+    "name": "Pink Road",
+    "description": "Nothing can stop you on this road,\nyou see everything through rose-colored glasses.\nImmunity to damage"
+  },
+  {
+    "cellType": 3,
+    "name": "Disco Road",
+    "description": "Evil tongues and strife have no power on Disco Road\n - the loud music drowns them out.\nImmunity to Strife"
+  },
+  {
+    "cellType": 4,
+    "name": "Road of Rage",
+    "description": "Awaken your inner beast and\nconquer all fears.\nImmunity to Fear"
+  },
+  {
+    "cellType": 5,
+    "name": "Road of Loneliness",
+    "description": "Loneliness won't let you\nrelax and forget.\nImmunity to Sloth"
+  }
+]

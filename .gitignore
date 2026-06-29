@@ -1,0 +1,36 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Output of go coverage
+*.out
+
+# Build output
+build/
+
+# Temp directories
+temp_fonts/
+temp_fonts_jp/
+
+# Logs
+*.log
+logs/
+debug_err.txt
+debug_out.txt
+emoji_error.log
+
+# Kilo local config
+.kilo/
+
+# Personal planning
+plan.md
+
+# OS files
+.DS_Store
+Thumbs.db
